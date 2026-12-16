@@ -1,0 +1,9 @@
+{
+  "ticket_id": "DEMO-1002",
+  "customer_name": "Demo Customer",
+  "customer_email": "demo@example.com",
+  "order_id": "ORD-DEMO-1002",
+  "channel": "website",
+  "subject": "Skin irritation after using product",
+  "message": "After using the moisturizer, I noticed a rash and burning sensation. I need someone from your team to contact me."
+}
