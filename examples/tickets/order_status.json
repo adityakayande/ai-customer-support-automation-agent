@@ -1,0 +1,9 @@
+{
+  "ticket_id": "DEMO-1001",
+  "customer_name": "Demo Customer",
+  "customer_email": "demo@example.com",
+  "order_id": "ORD-DEMO-1001",
+  "channel": "website",
+  "subject": "Where is my order?",
+  "message": "Hello, I placed an order three days ago. Could you please help me check its status?"
+}
