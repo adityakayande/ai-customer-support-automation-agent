@@ -1,5 +1,8 @@
 # AI Customer Support Automation Agent
 
+<img width="1613" height="893" alt="image(2)" src="https://github.com/user-attachments/assets/369e38c6-67d5-4aee-9668-96e6671d2cca" />
+
+
 An AI-assisted customer-support workflow built with **n8n** and **OpenRouter**. It accepts incoming support tickets, classifies intent and sentiment, drafts a contextual response, and routes sensitive or uncertain cases for human review.
 
 > **Project status:** Initial scaffold. Configure credentials, import the workflow, and complete the end-to-end tests before describing it as production-ready.
